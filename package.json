@@ -1,0 +1,9 @@
+{
+  "name": "frux-prompt-fixer-api",
+  "version": "2.0.0",
+  "private": true,
+  "description": "FRUX Prompt Fixer API for Vercel",
+  "engines": {
+    "node": "22.x"
+  }
+}
